@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://centricwave.co.kr/sitemap.xml
